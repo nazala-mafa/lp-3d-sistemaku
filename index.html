@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sistemaku — Sistem Bisnis, Digitalisasi &amp; AI</title>
+    <meta
+      name="description"
+      content="Jasa pengembangan sistem bisnis, digitalisasi workflow, dan integrasi AI yang dirancang mengikuti proses bisnis Anda."
+    />
+    <meta name="theme-color" content="#07080C" />
+    <meta property="og:title" content="Sistemaku — Sistem Bisnis, Digitalisasi & AI" />
+    <meta property="og:description" content="Sistem digital yang dirancang mengikuti proses bisnis Anda, dengan data terstruktur dan automasi berbasis AI." />
+    <meta property="og:type" content="website" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2307080C'/%3E%3Cpath d='M16 5l9 5v12l-9 5-9-5V10z' fill='none' stroke='%234F7CFF' stroke-width='2.4'/%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main">Lewati ke konten</a>
+
+    <!-- Canvas Three.js fixed (dekoratif) -->
+    <canvas id="bg" aria-hidden="true"></canvas>
+    <div class="cursor-ring" aria-hidden="true"></div>
+
+    <!-- ============ NAVBAR ============ -->
+    <header class="nav" id="nav">
+      <div class="nav-inner">
+        <a class="logo" href="#hero" aria-label="Sistemaku — ke atas">
+          <svg width="26" height="26" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <path d="M16 3l11 6v14l-11 6-11-6V9z" stroke="url(#lg)" stroke-width="2.2" />
+            <path d="M16 3v26M5 9l22 14M27 9L5 23" stroke="url(#lg)" stroke-width="1.2" opacity=".55" />
+            <defs>
+              <linearGradient id="lg" x1="4" y1="4" x2="28" y2="28">
+                <stop stop-color="#4F7CFF" />
+                <stop offset=".55" stop-color="#8B5CF6" />
+                <stop offset="1" stop-color="#22D3EE" />
+              </linearGradient>
+            </defs>
+          </svg>
+          <span>Sistemaku</span>
+        </a>
+        <nav class="nav-links" aria-label="Navigasi utama">
+          <a href="#problem">Masalah</a>
+          <a href="#approach">Pendekatan</a>
+          <a href="#services">Layanan</a>
+          <a href="#proof">Hasil</a>
+          <a href="#engagement">Kerja Sama</a>
+        </nav>
+        <a class="btn btn-sm btn-primary" href="#cta" data-magnetic><span>Konsultasi</span></a>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- ============ 01 · HERO ============ -->
+      <section id="hero" class="section hero" aria-labelledby="hero-title">
+        <div class="container">
+          <p class="eyebrow" data-hero-fade>01 · Sistem bisnis, digitalisasi &amp; AI</p>
+          <h1 id="hero-title" class="hero-title" aria-label="Bisnis Lebih Terstruktur. Data Lebih Bernilai. AI Lebih Berdampak.">
+            <span class="hl">Bisnis Lebih Terstruktur.</span>
+            <span class="hl">Data Lebih Bernilai.</span>
+            <span class="hl grad">AI Lebih Berdampak.</span>
+          </h1>
+          <p class="lead" data-hero-fade>
+            Kami membangun sistem digital yang dirancang mengikuti proses bisnis Anda, mengelola data secara terstruktur,
+            dan membuka peluang automasi berbasis AI.
+          </p>
+          <div class="btn-row" data-hero-fade>
+            <a class="btn btn-primary" href="#cta" data-magnetic><span>Konsultasikan kebutuhan</span></a>
+            <a class="btn btn-ghost" href="#services" data-magnetic><span>Lihat solusi</span></a>
+          </div>
+        </div>
+        <div class="scroll-hint" aria-hidden="true"><span></span></div>
+      </section>
+
+      <!-- ============ 02 · THE PROBLEM ============ -->
+      <section id="problem" class="section problem" aria-labelledby="problem-title">
+        <div class="container">
+          <p class="eyebrow" data-reveal>02 · The Problem</p>
+          <h2 id="problem-title" class="h2" data-reveal>Bisnis Anda masih bergantung pada proses manual?</h2>
+          <p class="lead" data-reveal>Data tersebar, laporan lambat, pekerjaan berulang, dan informasi sulit dipercaya.</p>
+
+          <ul class="problem-grid" id="problem-grid">
+            <li class="card problem-card">
+              <span class="card-num">01</span>
+              <h3>Data tersebar</h3>
+              <p>Informasi terpecah di spreadsheet, chat, dan buku catatan.</p>
+            </li>
+            <li class="card problem-card">
+              <span class="card-num">02</span>
+              <h3>Laporan lambat</h3>
+              <p>Rekap manual memakan waktu dan selalu datang terlambat.</p>
+            </li>
+            <li class="card problem-card">
+              <span class="card-num">03</span>
+              <h3>Pekerjaan berulang</h3>
+              <p>Input yang sama dikerjakan berkali-kali oleh banyak orang.</p>
+            </li>
+            <li class="card problem-card">
+              <span class="card-num">04</span>
+              <h3>Informasi sulit dipercaya</h3>
+              <p>Versi data berbeda-beda, sehingga keputusan jadi ragu-ragu.</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ============ 03 · OUR APPROACH (pinned di desktop) ============ -->
+      <section id="approach" class="section approach" aria-labelledby="approach-title">
+        <div class="container approach-inner">
+          <p class="eyebrow" data-reveal>03 · Our Approach</p>
+          <h2 id="approach-title" class="h2" data-reveal>Kami membangun sistem dari proses bisnisnya.</h2>
+
+          <div class="steps" id="steps">
+            <div class="steps-track" aria-hidden="true"><div class="steps-fill"></div></div>
+            <ol class="steps-list">
+              <li class="step"><span class="step-dot" aria-hidden="true"></span><span class="step-num">01</span><h3>Pahami alur kerja</h3></li>
+              <li class="step"><span class="step-dot" aria-hidden="true"></span><span class="step-num">02</span><h3>Rancang sistem</h3></li>
+              <li class="step"><span class="step-dot" aria-hidden="true"></span><span class="step-num">03</span><h3>Rapikan pencatatan data</h3></li>
+              <li class="step"><span class="step-dot" aria-hidden="true"></span><span class="step-num">04</span><h3>Integrasikan sistem</h3></li>
+              <li class="step"><span class="step-dot" aria-hidden="true"></span><span class="step-num">05</span><h3>Terapkan automasi dan AI sesuai kebutuhan</h3></li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ 04 · SERVICES ============ -->
+      <section id="services" class="section services" aria-labelledby="services-title">
+        <div class="container">
+          <p class="eyebrow" data-reveal>04 · Services</p>
+          <h2 id="services-title" class="h2" data-reveal>Solusi sesuai kebutuhan bisnis</h2>
+
+          <ul class="services-grid">
+            <li class="card service-card">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8h18M8 21h8M12 18v3"/><path d="M8 12l-1.5 1.5L8 15M12 12l1.5 1.5L12 15"/></svg>
+              <h3>Custom web application dan business systems</h3>
+              <p>Aplikasi web yang dibangun khusus untuk alur kerja dan aturan bisnis Anda.</p>
+            </li>
+            <li class="card service-card">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="6" r="2"/><circle cx="12" cy="18" r="2"/><circle cx="19" cy="6" r="2"/><path d="M7 6h10M6 8l5 8M18 8l-5 8"/></svg>
+              <h3>Digitalisasi workflow dan automasi</h3>
+              <p>Ubah proses manual menjadi alur digital yang berjalan otomatis dan terlacak.</p>
+            </li>
+            <li class="card service-card">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 7V3M15 7V3M7 7h10v4a5 5 0 0 1-10 0z"/><path d="M12 16v5"/></svg>
+              <h3>Integrasi API dan sistem yang sudah ada</h3>
+              <p>Hubungkan aplikasi, database, dan layanan pihak ketiga tanpa mengulang dari nol.</p>
+            </li>
+            <li class="card service-card">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5" rx="7" ry="3"/><path d="M5 5v6c0 1.7 3.1 3 7 3s7-1.3 7-3V5"/><path d="M5 11v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6"/></svg>
+              <h3>Data management dan business intelligence</h3>
+              <p>Data tertata rapi dengan dashboard yang membantu keputusan lebih cepat.</p>
+            </li>
+            <li class="card service-card">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M12 8.5l.9 1.9 1.9.9-1.9.9-.9 1.9-.9-1.9-1.9-.9 1.9-.9z"/></svg>
+              <h3>AI assistant, chatbot, dan integrasi model AI</h3>
+              <p>Asisten cerdas yang memahami data dan proses bisnis Anda.</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ============ 05 · PROOF OF WORK ============ -->
+      <section id="proof" class="section proof" aria-labelledby="proof-title">
+        <div class="container">
+          <p class="eyebrow" data-reveal>05 · Proof of Work</p>
+          <h2 id="proof-title" class="h2" data-reveal>Tunjukkan hasil, bukan sekadar teknologi.</h2>
+          <p class="lead" data-reveal>Studi kasus sebelum dan sesudah, demo aplikasi, contoh alur kerja, dan dampak yang terukur.</p>
+
+          <div class="proof-grid">
+            <!-- Studi kasus 1 -->
+            <article class="card case">
+              <div class="case-head">
+                <h3>Sistem kasir / POS</h3>
+                <span class="badge">Simulasi</span>
+              </div>
+              <div class="compare" style="--pos: 50%">
+                <div class="pane pane-after"><span class="pane-tag">Sesudah</span><p>Kasir terhubung stok real-time; laporan penjualan tersusun otomatis.</p></div>
+                <div class="pane pane-before"><span class="pane-tag">Sebelum</span><p>Transaksi dicatat di nota dan buku; stok dihitung manual tiap akhir hari.</p></div>
+                <span class="compare-handle" aria-hidden="true"></span>
+                <input type="range" min="0" max="100" value="50" aria-label="Geser untuk membandingkan sebelum dan sesudah: sistem kasir" />
+              </div>
+              <dl class="metrics">
+                <div><dt>Waktu rekap lebih singkat</dt><dd><span data-count="70" data-suffix="%">70%</span></dd></div>
+                <div><dt>Akurasi stok</dt><dd><span data-count="99" data-suffix="%">99%</span></dd></div>
+                <div><dt>Laporan harian (menit)</dt><dd><span data-count="5">5</span></dd></div>
+              </dl>
+            </article>
+
+            <!-- Studi kasus 2 -->
+            <article class="card case">
+              <div class="case-head">
+                <h3>Manajemen bengkel</h3>
+                <span class="badge">Simulasi</span>
+              </div>
+              <div class="compare" style="--pos: 50%">
+                <div class="pane pane-after"><span class="pane-tag">Sesudah</span><p>Work order digital, status servis terlihat, pengingat servis berkala terkirim.</p></div>
+                <div class="pane pane-before"><span class="pane-tag">Sebelum</span><p>Antrean dan riwayat servis di kertas; status kendaraan sulit dilacak.</p></div>
+                <span class="compare-handle" aria-hidden="true"></span>
+                <input type="range" min="0" max="100" value="50" aria-label="Geser untuk membandingkan sebelum dan sesudah: manajemen bengkel" />
+              </div>
+              <dl class="metrics">
+                <div><dt>Waktu tunggu lebih singkat</dt><dd><span data-count="40" data-suffix="%">40%</span></dd></div>
+                <div><dt>Riwayat servis tercatat</dt><dd><span data-count="100" data-suffix="%">100%</span></dd></div>
+                <div><dt>Pelanggan kembali</dt><dd><span data-count="3" data-suffix="x">3x</span></dd></div>
+              </dl>
+            </article>
+
+            <!-- Studi kasus 3 -->
+            <article class="card case">
+              <div class="case-head">
+                <h3>Pencatatan peternakan</h3>
+                <span class="badge">Simulasi</span>
+              </div>
+              <div class="compare" style="--pos: 50%">
+                <div class="pane pane-after"><span class="pane-tag">Sesudah</span><p>Dashboard populasi, pakan, dan kesehatan ternak dalam satu tempat.</p></div>
+                <div class="pane pane-before"><span class="pane-tag">Sebelum</span><p>Catatan pakan, bobot, dan kesehatan tersebar di buku dan ingatan.</p></div>
+                <span class="compare-handle" aria-hidden="true"></span>
+                <input type="range" min="0" max="100" value="50" aria-label="Geser untuk membandingkan sebelum dan sesudah: pencatatan peternakan" />
+              </div>
+              <dl class="metrics">
+                <div><dt>Waktu pencatatan lebih singkat</dt><dd><span data-count="60" data-suffix="%">60%</span></dd></div>
+                <div><dt>Efisiensi pakan</dt><dd><span data-count="15" data-suffix="%">15%</span></dd></div>
+                <div><dt>Data terpusat</dt><dd><span data-count="100" data-suffix="%">100%</span></dd></div>
+              </dl>
+            </article>
+          </div>
+          <p class="note">Seluruh studi kasus dan angka di atas adalah simulasi ilustratif, bukan data klien nyata.</p>
+        </div>
+      </section>
+
+      <!-- ============ 06 · ENGAGEMENT ============ -->
+      <section id="engagement" class="section engagement" aria-labelledby="engagement-title">
+        <div class="container">
+          <p class="eyebrow" data-reveal>06 · Engagement</p>
+          <h2 id="engagement-title" class="h2" data-reveal>Mulai dari masalah bisnis Anda.</h2>
+
+          <div class="timeline" id="timeline">
+            <div class="timeline-line" aria-hidden="true"><div class="timeline-fill"></div></div>
+            <ol class="timeline-list">
+              <li class="stage"><span class="stage-dot" aria-hidden="true"></span><span class="stage-num">01</span><h3>Konsultasi kebutuhan</h3></li>
+              <li class="stage"><span class="stage-dot" aria-hidden="true"></span><span class="stage-num">02</span><h3>Pemetaan proses</h3></li>
+              <li class="stage"><span class="stage-dot" aria-hidden="true"></span><span class="stage-num">03</span><h3>Estimasi ruang lingkup</h3></li>
+              <li class="stage"><span class="stage-dot" aria-hidden="true"></span><span class="stage-num">04</span><h3>Proposal solusi dan implementasi</h3></li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ 07 · FINAL CTA ============ -->
+      <section id="cta" class="section cta" aria-labelledby="cta-title">
+        <div class="container cta-inner">
+          <p class="eyebrow" data-reveal>07 · Mulai sekarang</p>
+          <h2 id="cta-title" class="h2 cta-title" data-reveal>
+            Apa yang bisa menjadi lebih baik jika sistem bisnis Anda dirancang dengan tepat?
+          </h2>
+          <p class="lead" data-reveal>Diskusikan proses bisnis, kendala operasional, dan peluang digitalisasi Anda.</p>
+          <div class="btn-row center" data-reveal>
+            <!-- GANTI: nomor WhatsApp atau link Calendly Anda -->
+            <a
+              class="btn btn-primary btn-lg"
+              href="https://wa.me/6280000000000?text=Halo%2C%20saya%20ingin%20menjadwalkan%20konsultasi%20awal."
+              target="_blank"
+              rel="noopener noreferrer"
+              data-magnetic
+            >
+              <span>Jadwalkan konsultasi awal</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="footer">
+      <div class="container footer-inner">
+        <a class="logo" href="#hero"><span>Sistemaku</span></a>
+        <p>Sistem bisnis, digitalisasi, dan AI.</p>
+        <p class="copy">© <span id="year">2026</span> Sistemaku. Hak cipta dilindungi.</p>
+      </div>
+    </footer>
+
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
